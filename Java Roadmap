@@ -1,0 +1,76 @@
+Java Basics to Advanced
+
+OOP fundamentals from java Perspective 
+
+1. Classes
+2. Object
+3. Constructor
+4. 4 Pillars
+    1. Inheritance 
+    2. Polymorphism 
+    3. Abstractions
+    4. Encapsulation
+
+Basic Overview of Java
+
+1. Procedural vs OOPs
+2. What is Java and what makes it platform-independent 
+3. JDK vs JRE vs JVM
+4. Installation 
+5. Setting Classpath Environment Variables
+6. Writing First Java Program 
+
+Go One Level Deeper
+1. Understanding Classes, Different Types and Objects
+    1. Abstract Classes
+    2. Inner Classes
+2. Understanding Variables
+    1. Static Variables
+    2. Final Variables
+    3. Primitive Variables 
+    4. Object References
+    5. Cover BigDecimal vs Double
+    6. Understanding Strings 
+        1. String Pool 
+        2. String Immutability 
+3. Access Specifiers
+4. Type Casting
+    1. Implicit Type Casting 
+    2. Explicit Type Casting 
+5. Understanding Method and Different Types
+    1. Cover Return Type
+    2. Cover static method
+    3. Method parameters
+    4. Pass by value & Pass by Reference
+    5. Overloading etc..
+6. How does memory management happen in java
+    1. Understand about heap and stack memory 
+7. Garbage Collector 
+8. Understand Constructor in Java
+    1. Private Constructor 
+    2. Default Constructor 
+    3. Parameterized Constructor 
+    4. Constructor vs Method 
+9. Files and Directories in JAva
+    1. Read and Write from file using scanners
+10. Understanding Package and Import 
+11. Understanding POJO 
+
+Different Operators 
+Control Flow Statements 
+Multithreading and concurrency - Understand different ways to achieve multithreading 
+
+Exception Handling 
+1. Handling compile time and run time errors 
+
+Generic Programming in JAva 
+- Understand how to write generic classes and methods in java and when to use 
+
+Java Collections 
+- List 
+- Queue 
+- Set
+- Map
+
+Java 8 Features 
+Unit Testing 
