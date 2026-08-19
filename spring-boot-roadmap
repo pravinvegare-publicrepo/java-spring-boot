@@ -1,0 +1,67 @@
+Spring Boot Basic To Advanced 
+
+
+Introduction to Spring Boot 
+
+1. What problem does it solve?’
+2. Its features and advantages  
+
+Setting up an initial Spring Boot Project
+1. Understand Layered Architecture  
+Understand Maven Pom.xml and Gradle Structure a bit 
+Spring Boot Annotations
+1. Spring Boot Application 
+2. Controller
+3. REST Controller
+4. Request Mapping 
+5. Get Mapping, Post Mapping, Put Mapping, Delete Mapping 
+6. @Autowired
+7. Component 
+8. Service 
+9. Repository 
+10. ComponentScan 
+11. Configuration 
+12. Value 
+13. Qualifier 
+14. Profile 
+15. EnableAutoConfiguration 
+16. Entity 
+17. Transactional 
+18. EnableCaching 
+19. Async 
+20. EnableScheduling, etc..
+
+Understanding Dependency Injection and Beans 
+Spring Boot Data Access 
+1. Spring JPA 
+2. Spring JDBC 
+3. Query Method 
+
+RESTful APIs with Spring Boot 
+
+
+Spring Boot Security 
+- Authentication and Authorization 
+
+Spring Boot Logging 
+Spring Boot Exception Handling 
+Spring Boot Caching 
+Spring Boot Interceptor 
+Spring Boot Scheduling 
+Spring Boot Unit Testing - Mockito
+Microservices topics with Spring Boot 
+- Introduction to Microservices 
+- Service Discovery using Eureka - Microservice Registry g
+- Tracing the request through multiple microservices 
+    - Sleuth and Zipkin 
+- Spring Boot Profiles - Different Properties based on env 
+- Spring Cloud Config Server - Its configuration management
+- Communication between different microservices 
+    - Sync 
+    - Async (Messaging Services) 
+- API Gateway 
+- Circuit Breaker 
+- CQRS
+- Deployment and containerisation 
+    - Creating executable JAR & WAR 
+    - Deploying to Docker container
